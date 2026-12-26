@@ -1,5 +1,8 @@
 # Curated list of dz3ai public projects shown on the homepage.
 # Fields: repo (required), description, site (optional live URL), fork (true for forks)
+- repo: deltajson
+  description: "Never-fail streaming JSON parser for LLM tool calls — parses half-finished tool arguments, with a public event stream, snapshot diagnostics, and a TUI debugger (djdb)."
+  site: https://dz3ai.github.io/deltajson/
 - repo: alleval
   description: Open-source LLM evaluation workspace for enterprise on-premise deployments — 8 OSS eval/observability tools as pinned submodules with license and maintenance guidance.
   site: https://github.com/dz3ai/alleval
